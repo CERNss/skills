@@ -1,6 +1,10 @@
 config.yaml
 .DS_Store
+skills/.gitignore
+skills/_*/
 skills/jh-admin/
+skills/jh-deploy/
+skills/jhs-backend-template/
 skills/jhs-service-deploy/
 skills/governing-otel-logs/
 skills/linear/
